@@ -67,8 +67,8 @@
 | 老板肉身 | 境外 |
 | 入口与过境 | 香港 |
 | 节点地区 | 香港、台湾、日本、新加坡、美国、韩国、英国、德国等 |
-| 落地 ISP | Sakura Link Limited、Amazon.com（AWS） |
-| 节点数量 | 50+ |
+| 落地 ISP | Komi、HK Cable TV、Nearoute、Streamline Servers、Akari Networks、Wap.ac、JSMSR Network、NTT PC Communications、Cogent Communications、NetLab Global、Lightnode、Sejong Networks、Oracle Cloud、Catixs、DigiRDP、Kaopu Cloud HK、Bell Canada、M247 Europe、O.m.c. Computers & Communications、BrainStorm Network、Trefoil Networks、Mailbox Internet Hizmetleri Sti.、Fedinyak Sergey Vyacheslavovich、TalkTalk、Baxet Group Inc. |
+| 节点数量 | 90+ |
 | 协议 | AnyTLS |
 | 设备限制 | 常规套餐中，6000GB 不限时包最多 20 台，其余不限设备数 |
 | 影音与 AI | 常规节点按地区支持，四档包月含 Emby |
