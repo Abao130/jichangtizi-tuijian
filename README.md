@@ -369,10 +369,8 @@
 | 独享住宅家宽定制 | ¥100/月起 | 需要指定地区的独享双 ISP 住宅出口时，通过工单确认地区和报价 |
 
 <p align="center">
-  <img src="https://jichangclub.com/wp-content/uploads/2026/10/1ce40cb9a4776bc.png" width="100%" alt="飞喵云节点测速图">
+  <img src="images/feimiaoyun.png" width="100%" alt="飞喵云机场梯子节点测试">
 </p>
-
-[飞喵云完整测评与订阅导入步骤](https://jichangclub.com/feimiaoyun-review/)
 
 ---
 
